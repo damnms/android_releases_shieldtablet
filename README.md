@@ -30,6 +30,10 @@ SHIELD Tablet K1 (shieldtablet). Downloads are on the
 - Battery, charging over USB, deep sleep
 - Encryption with screen lock; motion sensors in the browser
 - Stylus, USB OTG, Google apps (user reports)
+- Bluetooth audio, charging with a power adapter, standby overnight
+  (about 0.8 % per hour with Wi-Fi on), microSD, MTP, USB tethering,
+  hotspot with a client (it turns off the tablet's own Wi-Fi: one
+  radio) (user reports)
 
 ### Known issues
 
@@ -50,12 +54,13 @@ SHIELD Tablet K1 (shieldtablet). Downloads are on the
   wizard drawn partly outside the screen
 - Moving between 18.1 and 20 needs *Format data* in both directions
   (18.1 encrypts the whole partition, 20 per file)
+- Wi-Fi Direct is unreliable: reconnecting through a remembered group
+  fails, and some new connections fail or pass no data. Forgetting
+  remembered groups on both devices first helps (user reports)
 
 ### Not tested
 
-3.5 mm headphones, Bluetooth audio, hotspot with a client, Wi-Fi Direct,
-USB tethering, charging with a power adapter, standby overnight, microSD,
-MTP, the LTE model.
+3.5 mm headphones, the LTE model.
 
 ### Installation
 
