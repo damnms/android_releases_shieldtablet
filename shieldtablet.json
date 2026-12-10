@@ -1,12 +1,12 @@
 {
   "response": [
     {
-      "datetime": 1795742783,
-      "filename": "lineage-18.1-20261127-UNOFFICIAL-shieldtablet.zip",
-      "id": "6d138d0197801374726d3536ce30df0b67eb4966db88fe87cc5a4465079414d6",
+      "datetime": 1796898746,
+      "filename": "lineage-18.1-20261210-UNOFFICIAL-shieldtablet.zip",
+      "id": "8266abce0e901ca0c397f3125327bf5a7cfc5120893f73a3f5dea37da17c76e2",
       "romtype": "UNOFFICIAL",
-      "size": 520380070,
-      "url": "https://github.com/damnms/android_releases_shieldtablet/releases/download/shieldtablet-18.1-20261127/lineage-18.1-20261127-UNOFFICIAL-shieldtablet.zip",
+      "size": 520757492,
+      "url": "https://github.com/damnms/android_releases_shieldtablet/releases/download/shieldtablet-18.1-20261210/lineage-18.1-20261210-UNOFFICIAL-shieldtablet.zip",
       "version": "18.1"
     }
   ]
