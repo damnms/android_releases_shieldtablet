@@ -1,12 +1,12 @@
 {
   "response": [
     {
-      "datetime": 1796866615,
-      "filename": "lineage-20.0-20261210-UNOFFICIAL-shieldtablet.zip",
-      "id": "fb841a7a410d6714e891a3a7cfd4672243398a7e3c787db338cf32f20368ae77",
+      "datetime": 1797019006,
+      "filename": "lineage-20.0-20261211-UNOFFICIAL-shieldtablet.zip",
+      "id": "93ac16c9afa6bbe37c54344db144c424d8dc319f5a396afeb8641cac3c2a09b5",
       "romtype": "UNOFFICIAL",
-      "size": 565356359,
-      "url": "https://github.com/damnms/android_releases_shieldtablet/releases/download/shieldtablet-20.0-20261210/lineage-20.0-20261210-UNOFFICIAL-shieldtablet.zip",
+      "size": 565535994,
+      "url": "https://github.com/damnms/android_releases_shieldtablet/releases/download/shieldtablet-20.0-20261211/lineage-20.0-20261211-UNOFFICIAL-shieldtablet.zip",
       "version": "20.0"
     }
   ]
