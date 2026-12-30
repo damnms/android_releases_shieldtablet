@@ -54,9 +54,12 @@ SHIELD Tablet K1 (shieldtablet). Downloads are on the
   wizard drawn partly outside the screen
 - Moving between 18.1 and 20 needs *Format data* in both directions
   (18.1 encrypts the whole partition, 20 per file)
-- Wi-Fi Direct is unreliable: reconnecting through a remembered group
-  fails, and some new connections fail or pass no data. Forgetting
-  remembered groups on both devices first helps (user reports)
+- Wi-Fi Direct is unreliable: some new connections fail or pass no data
+  (user reports). The Wi-Fi firmware uses one channel at a time: while
+  the tablet is connected to Wi-Fi, a remembered group on another channel
+  fails. Forget remembered groups on both devices, or disconnect Wi-Fi
+- After using the hotspot, open the Wi-Fi Direct page again: it stays off
+  if it was already open
 
 ### Not tested
 
