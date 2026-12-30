@@ -27,9 +27,11 @@ SHIELD Tablet K1 (shieldtablet). Downloads are on the
   and encoding, screen recording
 - HDMI (mini-HDMI): picture and sound, plugging in and out while running,
   web video at normal speed
-- Battery, charging over USB, deep sleep
+- Battery, charging over USB (also powered off, with battery screen),
+  deep sleep
 - Encryption with screen lock; motion sensors in the browser
-- Stylus, USB OTG, Google apps (user reports)
+- Google apps (MindTheGapps 13 ARM), Magisk 31.1
+- Stylus, USB OTG (user reports)
 - Bluetooth audio, charging with a power adapter, standby overnight
   (about 0.8 % per hour with Wi-Fi on), microSD, MTP, USB tethering,
   hotspot with a client (it turns off the tablet's own Wi-Fi: one
@@ -96,7 +98,8 @@ the encrypted `/data`, so it installs only over ADB.
 - Bluetooth (A2DP with LDAC), audio, 3.5 mm headphones, microphone, GPS
 - Rear and front camera (1080p30 video), hardware video decoding and
   encoding (1080p60), screen recording
-- Battery, charging, deep sleep, microSD, MTP and PTP, USB OTG
+- Battery, charging (also powered off, with battery screen), deep
+  sleep, microSD, MTP and PTP, USB OTG
 - HDMI (mini-HDMI): picture and sound, plugging in and out while running
 - Encryption, screen lock, Google apps (Android 11, ARM)
 
