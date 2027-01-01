@@ -50,6 +50,8 @@ SHIELD Tablet K1 (shieldtablet). Downloads are on the
   code is set. To keep the worldwide table (36–48 and 149–165, no DFS):
   `adb shell settings put global wifi_country_code_from_scan 0`, then
   reboot; undo with `settings delete global wifi_country_code_from_scan`
+- Widevine runs at level L3 only, usually SD. Streaming apps can refuse
+  to play
 - HDMI sound starts about 5 s after the screen turns on
 - The camera offers no video stabilization (it halved the frame rate)
 - First boot: one user reports the boot animation and parts of the setup
