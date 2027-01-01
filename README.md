@@ -125,6 +125,8 @@ key of the build PC.
   data
 - Browser: sounds of web pages (WebAudio) have small gaps, on HDMI and
   on the speaker; video sound is clean
+- Widevine runs at level L3 only, usually SD. Streaming apps can refuse
+  to play
 - The music app Eleven crashes on a media key if nothing is playing
 - Not tested: headset microphone and button
 
