@@ -1,7 +1,7 @@
 # LineageOS for the NVIDIA SHIELD Tablet
 
 Unofficial LineageOS 20 (Android 13) and 18.1 (Android 11) for the NVIDIA
-SHIELD Tablet K1 (shieldtablet). Downloads are on the
+SHIELD Tablet and SHIELD Tablet K1 (shieldtablet). Downloads are on the
 [releases page](https://github.com/damnms/android_releases_shieldtablet/releases)
 (tags `shieldtablet-20.0-…` and `shieldtablet-18.1-…`).
 
@@ -73,7 +73,9 @@ SHIELD Tablet K1 (shieldtablet). Downloads are on the
 
 **Update from an earlier 20 release:** Settings → System → Updates, or
 `adb sideload` in the recovery. No data wipe. The recovery cannot read
-the encrypted `/data`, so it installs only over ADB.
+the encrypted `/data`, so it installs only over ADB. If you skipped
+20261230-2, flash the recovery from the release too: it removes the adb
+key of the build PC.
 
 **From 18.1 or another ROM:**
 
@@ -82,7 +84,8 @@ the encrypted `/data`, so it installs only over ADB.
    release, boot into the recovery
 3. Factory reset → Format data
 4. Apply update → Apply from ADB: `adb sideload lineage-20.0-….zip`
-5. Reboot system now (`adb reboot` from the recovery boots the recovery
+5. Optional: Google apps for Android 13 (ARM), in the same session
+6. Reboot system now (`adb reboot` from the recovery boots the recovery
    again)
 
 ## LineageOS 18.1
@@ -122,6 +125,7 @@ the encrypted `/data`, so it installs only over ADB.
   data
 - Browser: sounds of web pages (WebAudio) have small gaps, on HDMI and
   on the speaker; video sound is clean
+- The music app Eleven crashes on a media key if nothing is playing
 - Not tested: headset microphone and button
 
 ### Installation
